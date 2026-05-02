@@ -1,0 +1,59 @@
+{
+    "manufacturer": "Kibou",
+    "maintainer": "Kibou",
+    "bootloader": "tinyuf2",
+    "diode_direction": "COL2ROW",
+    "features": {
+        "bootmagic": true,
+        "command": false,
+        "console": false,
+        "extrakey": true,
+        "mousekey": true,
+        "nkro": true
+    },
+    "matrix_pins": {
+        "cols": [
+            "A6",
+            "F6",
+            "A11",
+            "A10",
+            "B7",
+            "B6",
+            "B5",
+            "B4",
+            "A7",
+            "B0",
+            "B1",
+            "B2",
+            "B10",
+            "B12",
+            "B13"
+        ],
+        "rows": [
+            "A9",
+            "A12",
+            "A3",
+            "A1",
+            "A0"
+        ]
+    },
+    "processor": "AT32F405",
+    "url": "",
+    "usb": {
+        "vid": "0x586A"
+    },
+    "indicators": {
+        "caps_lock": "A2"
+    },
+    "build": {
+        "debounce_type": "custom"
+    },
+    "debounce": 30,
+    "eeprom": {
+        "wear_leveling": {
+            "driver": "embedded_flash",
+            "logical_size": 3072,
+            "backing_size": 6144
+        }
+    }
+}
